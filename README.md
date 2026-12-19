@@ -1,6 +1,6 @@
 # FORME theme: editor preview images
 
-Preview tiles for the 11 FORME home blocks in the Salla theme editor's add-block picker (634 × 600 PNG).
+Preview tiles for the 12 FORME home blocks in the Salla theme editor's add-block picker (634 × 600 PNG).
 
 Each tile is a screenshot of the theme rendering demo content. Demo product names and every photo in the
 screenshots are placeholders. The photos are from Pexels, under the Pexels License (free for commercial use,
@@ -16,4 +16,6 @@ no attribution required): https://www.pexels.com/license/
 - **forme-lookbook**: [18173600](https://www.pexels.com/photo/18173600/)
 - **forme-social-gallery**: [6461392](https://www.pexels.com/photo/6461392/), [6461393](https://www.pexels.com/photo/6461393/), [5706275](https://www.pexels.com/photo/5706275/), [4641824](https://www.pexels.com/photo/4641824/), [8058727](https://www.pexels.com/photo/8058727/), [7445132](https://www.pexels.com/photo/7445132/)
 
-No other photos appear in the tiles. Text-heavy blocks (story, FAQ, newsletter) were shot at 1024 px wide, the rest at 1440 px.
+- **forme-perks**: no photos (icons and text only).
+
+No other photos appear in the tiles. Text-heavy blocks (story, FAQ, newsletter) were shot at 1024 px wide, the store-benefits strip (forme-perks) at 768 px so its text reads, the rest at 1440 px.
